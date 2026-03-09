@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: #0a0f1a;
+    color: #f8f7f4;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer utilities {
+  /* Chat panel scrollbar */
+  .scrollbar-chat::-webkit-scrollbar { width: 4px; }
+  .scrollbar-chat::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-chat::-webkit-scrollbar-thumb { background: #2d3a52; border-radius: 2px; }
+
+  /* Form panel scrollbar */
+  .scrollbar-form::-webkit-scrollbar { width: 4px; }
+  .scrollbar-form::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-form::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 2px; }
+
+  /* Field animation delays for staggered reveal */
+  .field-delay-0  { animation-delay: 0ms; }
+  .field-delay-1  { animation-delay: 60ms; }
+  .field-delay-2  { animation-delay: 120ms; }
+  .field-delay-3  { animation-delay: 180ms; }
+  .field-delay-4  { animation-delay: 240ms; }
+  .field-delay-5  { animation-delay: 300ms; }
+
+  /* Comparison table row delays */
+  .row-delay-0  { animation-delay: 0ms; }
+  .row-delay-1  { animation-delay: 50ms; }
+  .row-delay-2  { animation-delay: 100ms; }
+  .row-delay-3  { animation-delay: 150ms; }
+  .row-delay-4  { animation-delay: 200ms; }
+  .row-delay-5  { animation-delay: 250ms; }
+  .row-delay-6  { animation-delay: 300ms; }
+  .row-delay-7  { animation-delay: 350ms; }
+}

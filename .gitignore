@@ -1,0 +1,30 @@
+# Secrets / env
+.env
+backend/.env
+frontend/.env
+**/.env
+!.env.example
+!backend/.env.example
+
+# Python
+venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node
+frontend/node_modules/
+**/node_modules/
+
+# Build / tooling
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
